@@ -25,8 +25,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "IASDKCore",
-            url: "https://cdn2.inner-active.mobi/fmp-sdk/files/DTExchangeSDK-iOS-SPM-8.5.3.zip",
-            checksum: "1a3914fdbeb4ff5050747fe80a42d0101b062525ac5be2cceebb8bc60105edae" 
+            url: "https://cdn2.inner-active.mobi/fmp-sdk/files/DTExchangeSDK-iOS-SPM-8.5.4.zip",
+            checksum: "351bca519009df6aa552db6ba2ef6ef41737c84fba5a43ae694e6dd93591d254" 
         ),
     ]
 )
